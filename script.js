@@ -2,7 +2,7 @@ const catalogData = [
   {
     id: "engagement",
     title: "ENGAGEMENT PRICELIST",
-    images: ["images/img-3.jpeg", "images/img-4.jpeg"],
+    images: ["https://chimerical-cobbler-35a6ee.netlify.appimg-3.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appimg-4.jpeg"],
     packages: [
       {
         name: "SILVER",
@@ -24,7 +24,7 @@ const catalogData = [
   {
     id: "wedding package",
     title: "WEDDING PACKAGE",
-    images: ["images/img-28.jpeg", "images/img-29.jpeg"],
+    images: ["https://chimerical-cobbler-35a6ee.netlify.appimg-28.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appimg-29.jpeg"],
     packages: [
   {
     name: "PAKET SILVER",
@@ -87,7 +87,7 @@ const catalogData = [
   {
     id: "prewed-indoor",
     title: "PREWEDDING INDOOR",
-    images: ["images/img-5.jpeg", "images/img-6.jpeg"],
+    images: ["https://chimerical-cobbler-35a6ee.netlify.appimg-5.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appimg-6.jpeg"],
     packages: [
       {
         name: "PREWED 1",
@@ -109,7 +109,7 @@ const catalogData = [
   {
     id: "prewed-outdoor",
     title: "PREWEDDING OUTDOOR",
-    images: ["images/img-7.jpeg", "images/img-8.jpeg"],
+    images: ["https://chimerical-cobbler-35a6ee.netlify.appimg-7.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appimg-8.jpeg"],
     packages: [
       {
         name: "OUTDOOR 1",
@@ -131,7 +131,7 @@ const catalogData = [
   {
     id: "prewed-special",
     title: "SPECIAL PREWEDDING (INDOOR & OUTDOOR)",
-    images: ["images/img-9.jpeg"],
+    images: ["https://chimerical-cobbler-35a6ee.netlify.appimg-9.jpeg"],
     packages: [
       {
         name: "SPECIAL PACKAGE",
@@ -151,7 +151,7 @@ const catalogData = [
   {
     id: "couple",
     title: "COUPLE PRICELIST",
-    images: ["images/img-10.jpeg"],
+    images: ["https://chimerical-cobbler-35a6ee.netlify.appimg-10.jpeg"],
     packages: [
       {
         name: "COUPLE 1",
@@ -168,7 +168,7 @@ const catalogData = [
   {
     id: "maternity",
     title: "MATERNITY STUDIO",
-    images: ["images/img-11.jpeg", "images/img-12.jpeg"],
+    images: ["https://chimerical-cobbler-35a6ee.netlify.appimg-11.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appimg-12.jpeg"],
     packages: [
       {
         name: "PAKET A",
@@ -195,7 +195,7 @@ const catalogData = [
   {
     id: "birthday",
     title: "BIRTHDAY PRICELIST",
-    images: ["images/img-13.jpeg", "images/img-14.jpeg"],
+    images: ["https://chimerical-cobbler-35a6ee.netlify.appimg-13.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appimg-14.jpeg"],
     packages: [
       {
         name: "BIRTHDAY 1",
@@ -218,7 +218,7 @@ const catalogData = [
   {
     id: "personal",
     title: "PERSONAL PRICELIST",
-    images: ["images/img-15.jpeg", "images/img-16.jpeg", "images/img-17.jpeg"],
+    images: ["https://chimerical-cobbler-35a6ee.netlify.appimg-15.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appimg-16.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appimg-17.jpeg"],
     packages: [
       {
         name: "PERSONAL 1",
@@ -255,7 +255,7 @@ const catalogData = [
   {
     id: "group",
     title: "GROUP PRICELIST",
-    images: ["images/img-18.jpeg"],
+    images: ["https://chimerical-cobbler-35a6ee.netlify.appimg-18.jpeg"],
     packages: [
       {
         name: "SERU 1",
@@ -282,7 +282,7 @@ const catalogData = [
   {
     id: "graduation-indoor",
     title: "GRADUATION INDOOR",
-    images: ["images/img-19.jpeg", "images/img-20.jpeg"],
+    images: ["https://chimerical-cobbler-35a6ee.netlify.appimg-19.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appimg-20.jpeg"],
     packages: [
       {
         name: "TOGA 1",
@@ -309,7 +309,7 @@ const catalogData = [
   {
     id: "graduation-outdoor",
     title: "GRADUATION OUTDOOR",
-    images: ["images/img-21.jpeg", "images/img-22.jpeg", "images/img-23.jpeg", "images/img-25.jpeg"],
+    images: ["https://chimerical-cobbler-35a6ee.netlify.appimg-21.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appimg-22.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appimg-23.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appimg-25.jpeg"],
     packages: [
       {
         name: "PERSONAL TOGA 1",
@@ -356,7 +356,7 @@ const catalogData = [
   {
     id: "family",
     title: "FAMILY PRICELIST",
-    images: ["images/img-26.jpeg", "images/img-24.jpeg"],
+    images: ["https://chimerical-cobbler-35a6ee.netlify.appimg-26.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appimg-24.jpeg"],
     packages: [
       {
         name: "SMALL",
@@ -393,7 +393,7 @@ const catalogData = [
   {
     id: "event",
     title: "DOKUMENTASI ACARA",
-    images: ["images/img-27.jpeg"],
+    images: ["https://chimerical-cobbler-35a6ee.netlify.appimg-27.jpeg"],
     packages: [
       {
         name: "SIMPLE",
@@ -416,28 +416,28 @@ const catalogData = [
     id: "contoh-background",
     title: "CONTOH BACKGROUND STUDIO",
     images: [
-      "images/contoh-1.jpeg", "images/contoh-2.jpeg", "images/contoh-3.jpeg",
-      "images/contoh-4.jpeg", "images/contoh-5.jpeg", "images/contoh-6.jpeg",
-      "images/contoh-7.jpeg", "images/contoh-8.jpeg", "images/contoh-9.jpeg",
-      "images/contoh-10.jpeg", "images/contoh-11.jpeg"
+      "https://chimerical-cobbler-35a6ee.netlify.appcontoh-1.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appcontoh-2.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appcontoh-3.jpeg",
+      "https://chimerical-cobbler-35a6ee.netlify.appcontoh-4.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appcontoh-5.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appcontoh-6.jpeg",
+      "https://chimerical-cobbler-35a6ee.netlify.appcontoh-7.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appcontoh-8.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appcontoh-9.jpeg",
+      "https://chimerical-cobbler-35a6ee.netlify.appcontoh-10.jpeg", "https://chimerical-cobbler-35a6ee.netlify.appcontoh-11.jpeg"
     ],
     packages: [
       {
         name: "STUDIO 1",
         price: "Foto contoh-1 s/d contoh-3",
-        image: "images/contoh-1.jpeg",
+        image: "https://chimerical-cobbler-35a6ee.netlify.appcontoh-1.jpeg",
         features: ["Koleksi: contoh-1, contoh-2, contoh-3", "Klik foto di bawah untuk preview penuh"]
       },
       {
         name: "STUDIO 2",
         price: "Foto contoh-6,7,8,10,11",
-        image: "images/contoh-6.jpeg",
+        image: "https://chimerical-cobbler-35a6ee.netlify.appcontoh-6.jpeg",
         features: ["Koleksi: contoh-6 s/d contoh-11", "Klik foto di bawah untuk preview penuh"]
       },
       {
         name: "STUDIO 3",
         price: "Foto contoh-4, contoh-5, contoh-9",
-        image: "images/contoh-4.jpeg",
+        image: "https://chimerical-cobbler-35a6ee.netlify.appcontoh-4.jpeg",
         features: ["Koleksi: contoh-4, contoh-5, contoh-9", "Klik foto di bawah untuk preview penuh"]
       }
     ]
@@ -644,7 +644,7 @@ const galleryPhotos = [];
 galleryGroups.forEach((grp) => {
   for (let i = 1; i <= grp.count; i++) {
     galleryPhotos.push({
-      base: `images/${grp.prefix}-${i}`,
+      base: `https://chimerical-cobbler-35a6ee.netlify.app${grp.prefix}-${i}`,
       category: grp.category,
       label: grp.label,
       title: `${grp.title} (${i})`
