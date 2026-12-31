@@ -39,11 +39,11 @@ body {
 }
 
 .cover-1 {
-  background: #0a0a0a url('images/img-1.jpeg') center/cover no-repeat;
+  background: #0a0a0a url('https://chimerical-cobbler-35a6ee.netlify.appimg-1.jpeg') center/cover no-repeat;
 }
 
 .cover-2 {
-  background: #111111 url('images/img-2.jpeg') center/cover no-repeat;
+  background: #111111 url('https://chimerical-cobbler-35a6ee.netlify.appimg-2.jpeg') center/cover no-repeat;
 }
 
 .scroll-down-pill {
